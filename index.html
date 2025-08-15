@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quarterly Earnings Report</title>
+    <!-- RevealJS core + theme via CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.css" id="theme">
+    <!-- Syntax highlighting theme -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/monokai.css">
+    <style>
+      /* Tiny tweaks for readability */
+      .reveal h1, .reveal h2, .reveal h3 { letter-spacing: .2px; }
+      .reveal section p { line-height: 1.4; }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+        <!-- Slide 1: Markdown (contains your email) -->
+        <section data-markdown>
+          <textarea data-template>
+            # Quarterly Earnings Report
+            **Prepared by:** 22f3001735@ds.study.iitm.ac.in
+
+            - Revenue Growth: **+12%**
+            - Profit Margin: **18%**
+            - Market Share: **25%**
+
+            ---
+
+            ## Agenda
+            1. Revenue Trends
+            2. Expense Breakdown
+            3. Forecast & Risks
+          </textarea>
+        </section>
+
+        <!-- Slide 2: Animated Fragments -->
+        <section>
+          <h2>Revenue Highlights</h2>
+          <ul>
+            <li class="fragment">Q1: $5.0M</li>
+            <li class="fragment">Q2: $5.6M</li>
+            <li class="fragment fade-up">Q3: $6.2M</li>
+            <li class="fragment fade-in-then-out">Q4: $6.8M</li>
+          </ul>
+          <aside class="notes">
+            Call out that Q4 acceleration aligns with product launch and seasonal uplift.
+          </aside>
+        </section>
+
+        <!-- Slide 3: Code with syntax highlighting + line highlights -->
+        <section>
+<pre><code class="language-python" data-line-numbers="1-2|4-6">
+import pandas as pd
+import numpy as np
+
+# Load quarterly earnings
+df = pd.DataFrame({{"quarter": ["Q1","Q2","Q3","Q4"], "revenue": [5.0, 5.6, 6.2, 6.8]}})
+df.describe()
+</code></pre>
+          <aside class="notes">
+            Mention we maintain a reproducible data pipeline; this snippet is illustrative.
+          </aside>
+        </section>
+
+        <!-- Slide 4: Financial Math (MathJax) -->
+        <section>
+          <h2>Return on Equity</h2>
+          <p>Financial efficiency metric:</p>
+          \[
+            ROE = \frac{\text{Net Income}}{\text{Shareholders' Equity}}
+          \]
+          <p>Compound Annual Growth Rate (CAGR):</p>
+          \[
+            CAGR = \left(\frac{\text{Ending Value}}{\text{Beginning Value}}\right)^{\frac{1}{n}} - 1
+          \]
+          <aside class="notes">
+            Use ROE to compare profitability; use CAGR for multi-year growth assessment.
+          </aside>
+        </section>
+
+        <!-- Slide 5: Closing with speaker notes -->
+        <section>
+          <h2>Closing & Next Steps</h2>
+          <p>Questions? Contact: <a href="mailto:22f3001735@ds.study.iitm.ac.in">22f3001735@ds.study.iitm.ac.in</a></p>
+          <aside class="notes">
+            Invite questions. Point stakeholders to appendix slides or the data room.
+            Remind them the deck is available on GitHub Pages.
+          </aside>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- Reveal core -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    <!-- Plugins -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/math/math.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+
+    <script>
+      Reveal.initialize({
+        controls: true,
+        progress: true,
+        slideNumber: true,
+        hash: true,
+        plugins: [ RevealMarkdown, RevealHighlight, RevealMath, RevealNotes ],
+        math: {
+          // Use MathJax v2 for best compatibility with the plugin
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js',
+          config: 'TeX-AMS_HTML-full'
+        }
+      });
+    </script>
+  </body>
+</html>
